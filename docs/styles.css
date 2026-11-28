@@ -178,6 +178,7 @@ body {
 
 .map-panel { position: relative; min-height: 420px; }
 #map { position: absolute; inset: 0; }
+.jump-results { display: none; }
 .leaflet-container { font-family: inherit; }
 .map-popup { font-size: .85rem; line-height: 1.5; }
 .map-popup strong { display: block; margin-bottom: 4px; }
@@ -225,9 +226,47 @@ body {
 }
 
 @media (max-width: 860px) {
-  .layout { grid-template-columns: 1fr; }
-  .map-panel { order: -1; min-height: 300px; }
-  .results-panel { padding-top: 12px; }
+  /* Let the whole page scroll instead of trapping results in a nested pane. */
+  html, body { height: auto; }
+  body { min-height: 100vh; }
+  .app-header, .controls { flex: 0 0 auto; }
+
+  .layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .map-panel {
+    order: -1;
+    flex: 0 0 260px;
+    height: 260px;
+    min-height: 260px;
+  }
+  .results-panel {
+    flex: 1 0 auto;
+    overflow: visible;
+    padding-top: 12px;
+    padding-bottom: 56px;
+    scroll-margin-top: 12px;
+  }
+  .jump-results {
+    display: inline-block;
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 500;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    box-shadow: var(--shadow);
+    color: var(--navy);
+    font-size: .82rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 8px 14px;
+  }
+
   .diocese-chip { display: none; }
   .field { flex: 1 1 120px; }
   .app-header { padding: 12px 14px; }

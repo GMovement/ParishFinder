@@ -118,6 +118,10 @@ def search(
             and (after_minutes is None or entry.start_minutes >= after_minutes)
             and (before_minutes is None or entry.start_minutes <= before_minutes)
         ]
+        if not matching:
+            # The sacraments/day/time filters belong to the result set, not
+            # just the times shown on a card: drop parishes with no matches.
+            continue
         matching.sort(
             key=lambda entry: (
                 (entry.day_index - today) % 7,

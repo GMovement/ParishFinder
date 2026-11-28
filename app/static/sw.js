@@ -1,4 +1,4 @@
-const CACHE_NAME = 'parish-finder-v2';
+const CACHE_NAME = 'parish-finder-v3';
 const APP_SHELL = [
   '/', '/index.html', '/styles.css', '/app.js', '/manifest.webmanifest',
   '/icon.svg', '/icon-192.png', '/icon-512.png',

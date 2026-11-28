@@ -192,7 +192,7 @@ def _copy_assets(out: Path, stamp: str) -> None:
 
     sw = (STATIC_DIR / "sw.js").read_text(encoding="utf-8")
     sw = sw.replace(
-        "const CACHE_NAME = 'parish-finder-v2';",
+        "const CACHE_NAME = 'parish-finder-v3';",
         f"const CACHE_NAME = 'parish-finder-static-{stamp}';",
     )
     shell = (

@@ -5,7 +5,8 @@ A web app (installable as a PWA on phones and desktop) for finding **Mass, Confe
 ## What works today
 
 - Location search by city, ZIP, or parish name, plus device geolocation.
-- Filters by sacrament type, weekday, and time window; radius up to 100 miles.
+- Filters by sacrament type, weekday, and time window; radius up to 100 miles. Parishes with no matching times are omitted from the list and map, and the list shows a clear empty-state message when nothing matches.
+- Mobile layout scrolls the whole page past a compact map, with a "View results" shortcut over the map.
 - Results show distance, address, source diocese, next matching times, map pins, and directions.
 - Detail panel shows the full weekly schedule, language/notes, date-specific overrides where published, source link, and when the data was last checked.
 - Data is sourced and timestamped; stale data is flagged in the UI.

@@ -106,7 +106,8 @@ function staticSearch(params) {
   }
   nearby.sort((left, right) => left[1] - right[1]);
 
-  const results = nearby.map(([parish, distance]) => {
+  const results = [];
+  for (const [parish, distance] of nearby) {
     const today = weekdayIndex(parish);
     const matching = parish.entries.filter((entry) =>
       kinds.includes(entry.kind)
@@ -114,6 +115,7 @@ function staticSearch(params) {
       && (after === null || entry.start_minutes >= after)
       && (before === null || entry.start_minutes <= before)
     );
+    if (!matching.length) continue; // filters apply to the result list, not just the times
     matching.sort((left, right) => {
       const leftOffset = (left.day_index - today + 7) % 7;
       const rightOffset = (right.day_index - today + 7) % 7;
@@ -123,7 +125,7 @@ function staticSearch(params) {
       .map((entry) => entry.last_verified_at)
       .filter(Boolean)
       .sort();
-    return {
+    results.push({
       id: parish.id,
       external_id: parish.external_id,
       name: parish.name,
@@ -147,8 +149,8 @@ function staticSearch(params) {
         ...entry,
         day_offset: (entry.day_index - today + 7) % 7,
       })),
-    };
-  });
+    });
+  }
 
   return {
     center_lat: lat,
@@ -300,7 +302,9 @@ function overrideDateText(value) {
 }
 
 function initMap() {
-  map = L.map('map').setView([state.lat, state.lon], 12);
+  // On small screens the page scrolls past the map; don't trap the wheel in Leaflet.
+  const compact = window.matchMedia('(max-width: 860px)').matches;
+  map = L.map('map', { scrollWheelZoom: !compact }).setView([state.lat, state.lon], 12);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; OpenStreetMap contributors',
     maxZoom: 19,
@@ -341,8 +345,10 @@ function renderMarkers(results) {
 function renderResults(data) {
   state.results = data.results;
   el('resultCount').textContent =
-    `${data.total} ${data.total === 1 ? 'parish' : 'parishes'} within ${data.radius_miles} mi`;
+    `${data.total} matching ${data.total === 1 ? 'parish' : 'parishes'} within ${data.radius_miles} mi`;
   el('centerLabel').textContent = `near ${data.center_label}`;
+  const jump = el('jumpToResults');
+  if (jump) jump.textContent = `View ${data.total} ${data.total === 1 ? 'result' : 'results'} ↓`;
 
   const banner = el('statusBanner');
   const stale = data.results.some((parish) => {
@@ -361,7 +367,8 @@ function renderResults(data) {
   if (!data.total) {
     const li = document.createElement('li');
     li.className = 'empty';
-    li.innerHTML = 'No parishes matched. Try a larger radius, another day, or a different time window. ' +
+    li.innerHTML = `No parishes matched these filters within ${data.radius_miles} mi. ` +
+      'Try a larger radius, another day, or a different time window. ' +
       'Times come from diocesan directories and can change, so check the parish site before traveling.';
     list.append(li);
   }
@@ -385,7 +392,7 @@ function renderResults(data) {
       <p class="address">${escapeHtml(parish.address || parish.city || '')}</p>
       <p class="source-label">${escapeHtml(parish.source_name || parish.diocese || '')}</p>
       <div class="kind-tags">${tags}</div>
-      ${times ? `<ul class="times">${times}</ul>` : '<p class="address">No times match these filters.</p>'}
+      ${times ? `<ul class="times">${times}</ul>` : ''}
       <div class="card-actions">
         <button class="link-button" data-detail="${parish.id}">All times</button>
         <a class="link-button" target="_blank" rel="noopener"
