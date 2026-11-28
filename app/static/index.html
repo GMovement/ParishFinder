@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#18324f">
+  <meta name="description" content="Find Mass, Confession and Eucharistic Adoration times from participating Catholic dioceses.">
+  <title>Parish Finder · Catholic Mass Times</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">✠</span>
+      <div>
+        <h1>Parish Finder</h1>
+        <p>Mass · Confession · Adoration</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <span id="sourceChip" class="diocese-chip">Loading sources…</span>
+      <button id="installBtn" class="button button-ghost" hidden>Install app</button>
+    </div>
+  </header>
+
+  <section class="controls" aria-label="Search controls">
+    <form id="searchForm">
+      <div class="search-row">
+        <div class="autocomplete">
+          <label for="placeInput">Search near a city, ZIP, or parish</label>
+          <input id="placeInput" type="search" placeholder="e.g. Milwaukee, New York, Tucson, or a parish"
+                 autocomplete="off" spellcheck="false">
+          <ul id="placeSuggestions" class="suggestions" role="listbox" hidden></ul>
+        </div>
+        <button type="button" id="locateBtn" class="button button-secondary" title="Use my current location">◎ My location</button>
+        <button type="submit" class="button button-primary">Search</button>
+      </div>
+
+      <div class="filters">
+        <div class="chip-group" id="kindChips" role="group" aria-label="What are you looking for?">
+          <button type="button" class="chip active" data-kind="mass">Mass</button>
+          <button type="button" class="chip active" data-kind="confession">Confession</button>
+          <button type="button" class="chip active" data-kind="adoration">Adoration</button>
+        </div>
+        <label class="field">Day
+          <select id="daySelect">
+            <option value="">Any day</option>
+            <option value="0">Monday</option>
+            <option value="1">Tuesday</option>
+            <option value="2">Wednesday</option>
+            <option value="3">Thursday</option>
+            <option value="4">Friday</option>
+            <option value="5">Saturday</option>
+            <option value="6">Sunday</option>
+          </select>
+        </label>
+        <label class="field">After
+          <input id="afterTime" type="time">
+        </label>
+        <label class="field">Before
+          <input id="beforeTime" type="time">
+        </label>
+        <label class="field">Within
+          <select id="radiusSelect">
+            <option value="2">2 miles</option>
+            <option value="5">5 miles</option>
+            <option value="10" selected>10 miles</option>
+            <option value="25">25 miles</option>
+            <option value="50">50 miles</option>
+            <option value="100">100 miles</option>
+          </select>
+        </label>
+      </div>
+    </form>
+  </section>
+
+  <main class="layout">
+    <section class="results-panel" aria-label="Results">
+      <div class="results-head">
+        <h2 id="resultCount">Finding parishes…</h2>
+        <span id="centerLabel"></span>
+      </div>
+      <div id="statusBanner" class="banner" hidden></div>
+      <ul id="resultsList" class="results" aria-live="polite"></ul>
+    </section>
+    <section class="map-panel" aria-label="Map of results">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <aside id="detailDrawer" class="drawer" hidden aria-label="Parish details">
+    <button id="closeDrawer" class="drawer-close" aria-label="Close details">×</button>
+    <div id="detailContent"></div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

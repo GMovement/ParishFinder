@@ -1,0 +1,623 @@
+[
+  {
+    "key": "mobile",
+    "name": "Archdiocese of Mobile",
+    "url": "https://27961.sites.ecatholic.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "AL",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with li.site[id], coordinates, .siteInfo and Mass/Confession/Adoration blocks."
+  },
+  {
+    "key": "fairbanks",
+    "name": "Diocese of Fairbanks",
+    "url": "https://www.dioceseoffairbanks.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "AK",
+    "verified": true,
+    "default_limit": 50,
+    "notes": "Verified eCatholic parish finder with coordinates and sacrament times."
+  },
+  {
+    "key": "fresno",
+    "name": "Diocese of Fresno",
+    "url": "https://dioceseoffresno.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "CA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder; 136 parishes with embedded Mass times."
+  },
+  {
+    "key": "colorado_springs",
+    "name": "Diocese of Colorado Springs",
+    "url": "https://www.diocs.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "CO",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with all three sacrament blocks."
+  },
+  {
+    "key": "palm_beach",
+    "name": "Diocese of Palm Beach",
+    "url": "https://ptdiocese.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "FL",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and sacrament times."
+  },
+  {
+    "key": "lafayette_in",
+    "name": "Diocese of Lafayette-in-Indiana",
+    "url": "https://www.dol-in.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "IN",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder; explicit Indiana timezone."
+  },
+  {
+    "key": "sioux_city",
+    "name": "Diocese of Sioux City",
+    "url": "https://22386.sites.ecatholic.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "IA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and all sacrament blocks."
+  },
+  {
+    "key": "dubuque",
+    "name": "Archdiocese of Dubuque",
+    "url": "https://dbqarch.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "IA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder; 208 parishes."
+  },
+  {
+    "key": "lafayette_la",
+    "name": "Diocese of Lafayette",
+    "url": "https://nd9za.sites.ecatholic.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "LA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder; 151 parishes."
+  },
+  {
+    "key": "baton_rouge",
+    "name": "Diocese of Baton Rouge",
+    "url": "https://26904.sites.ecatholic.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "LA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with all sacrament blocks."
+  },
+  {
+    "key": "houma_thibodaux",
+    "name": "Diocese of Houma-Thibodaux",
+    "url": "https://htdiocese.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "LA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder."
+  },
+  {
+    "key": "portland_me",
+    "name": "Diocese of Portland",
+    "url": "https://38954.sites.ecatholic.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "ME",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder; 158 parishes."
+  },
+  {
+    "key": "worcester",
+    "name": "Diocese of Worcester",
+    "url": "https://worcesterdiocese.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "MA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with all sacrament blocks."
+  },
+  {
+    "key": "springfield_ma",
+    "name": "Diocese of Springfield",
+    "url": "https://diospringfield.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "MA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with start/end times."
+  },
+  {
+    "key": "boston_catholic",
+    "name": "Archdiocese of Boston",
+    "url": "https://www.bostoncatholic.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "MA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "marquette",
+    "name": "Diocese of Marquette",
+    "url": "https://www.dioceseofmarquette.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "MI",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with all sacrament blocks."
+  },
+  {
+    "key": "duluth",
+    "name": "Diocese of Duluth",
+    "url": "https://www.dioceseduluth.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "MN",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "crookston",
+    "name": "Diocese of Crookston",
+    "url": "https://www.crookston.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "MN",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with all sacrament blocks."
+  },
+  {
+    "key": "jackson_ms",
+    "name": "Diocese of Jackson",
+    "url": "https://jacksondiocese.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "MS",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with all sacrament blocks."
+  },
+  {
+    "key": "biloxi",
+    "name": "Diocese of Biloxi",
+    "url": "https://2647.sites.ecatholic.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "MS",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "grand_island",
+    "name": "Diocese of Grand Island",
+    "url": "https://gidiocese.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "NE",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with all sacrament blocks."
+  },
+  {
+    "key": "reno",
+    "name": "Diocese of Reno",
+    "url": "https://catholicreno.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "NV",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "trenton",
+    "name": "Diocese of Trenton",
+    "url": "https://dioceseoftrenton.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "NJ",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "santa_fe",
+    "name": "Archdiocese of Santa Fe",
+    "url": "https://archdiosf.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "NM",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with all sacrament blocks."
+  },
+  {
+    "key": "las_cruces",
+    "name": "Diocese of Las Cruces",
+    "url": "https://12381.sites.ecatholic.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "NM",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "fargo",
+    "name": "Diocese of Fargo",
+    "url": "https://fargodiocese.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "ND",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder; 137 parishes."
+  },
+  {
+    "key": "bismarck",
+    "name": "Diocese of Bismarck",
+    "url": "https://bismarckdiocese.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "ND",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with all sacrament blocks."
+  },
+  {
+    "key": "okc",
+    "name": "Archdiocese of Oklahoma City",
+    "url": "https://archokc.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "OK",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with adoration ranges."
+  },
+  {
+    "key": "tulsa",
+    "name": "Diocese of Tulsa",
+    "url": "https://www.dioceseoftulsa.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "OK",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "portland_or",
+    "name": "Archdiocese of Portland in Oregon",
+    "url": "https://12494.sites.ecatholic.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "OR",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder; 168 parishes."
+  },
+  {
+    "key": "pittsburgh",
+    "name": "Diocese of Pittsburgh",
+    "url": "https://diopitt.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "PA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "providence_diocese",
+    "name": "Diocese of Providence",
+    "url": "https://www.dioceseofprovidence.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "RI",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder; 170 parishes with all sacrament blocks."
+  },
+  {
+    "key": "knoxville",
+    "name": "Diocese of Knoxville",
+    "url": "https://dioknox.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "TN",
+    "timezone": "America/New_York",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder; East Tennessee is Eastern time."
+  },
+  {
+    "key": "amarillo",
+    "name": "Diocese of Amarillo",
+    "url": "https://dioama.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "TX",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "corpus_christi",
+    "name": "Diocese of Corpus Christi",
+    "url": "https://diocesecc.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "TX",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with all sacrament blocks."
+  },
+  {
+    "key": "brownsville",
+    "name": "Diocese of Brownsville",
+    "url": "http://cdob.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "TX",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "beaumont",
+    "name": "Diocese of Beaumont",
+    "url": "https://897loa.sites.ecatholic.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "TX",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "san_angelo",
+    "name": "Diocese of San Angelo",
+    "url": "https://sanangelodiocese.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "TX",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with all sacrament blocks."
+  },
+  {
+    "key": "salt_lake",
+    "name": "Diocese of Salt Lake City",
+    "url": "https://64e80a.sites.ecatholic.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "UT",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with coordinates and times."
+  },
+  {
+    "key": "madison",
+    "name": "Diocese of Madison",
+    "url": "https://14385.sites.ecatholic.com/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "WI",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder; 163 parishes."
+  },
+  {
+    "key": "cheyenne",
+    "name": "Diocese of Cheyenne",
+    "url": "https://dcwy.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "WY",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with 290 sacramentDay blocks."
+  },
+  {
+    "key": "helena",
+    "name": "Diocese of Helena",
+    "url": "https://diocesehelena.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "MT",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder with Mass, Confession and Adoration blocks."
+  },
+  {
+    "key": "steubenville",
+    "name": "Diocese of Steubenville",
+    "url": "https://www.diosteub.org/parishfinder",
+    "adapter": "ecatholic_finder",
+    "state": "OH",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified eCatholic parish finder: 54 sites, 53 massTimes, 46 confessionTimes, 24 adorationTimes."
+  },
+  {
+    "key": "wilmington",
+    "name": "Diocese of Wilmington",
+    "url": "https://cdow.org/find-a-parish/",
+    "adapter": "dpi_gis_directory",
+    "state": "DE",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified DPI GIS list: 108 items with data-mass-times JSON rows."
+  },
+  {
+    "key": "little_rock",
+    "name": "Diocese of Little Rock",
+    "url": "https://www.dolr.org/mass-times",
+    "adapter": "arkansas_mass_times",
+    "state": "AR",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified nine day-tabled Mass schedules covering 135 parish links; coordinates use official city centroids when the table omits them."
+  },
+  {
+    "key": "bridgeport",
+    "name": "Diocese of Bridgeport",
+    "url": "https://www.bridgeportdiocese.org/mass-times/",
+    "adapter": "bridgeport_api_directory",
+    "state": "CT",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified 77 parish buttons with a first-party wp-json Mass/Confession/Adoration API; coordinates use Connecticut town centroids."
+  },
+  {
+    "key": "wichita",
+    "name": "Diocese of Wichita",
+    "url": "https://catholicdioceseofwichita.org/parishes/",
+    "adapter": "wichita_directory",
+    "state": "KS",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified 93 parish cards with embedded plPlaces coordinates and Mass/Adoration text on the directory page."
+  },
+  {
+    "key": "hartford",
+    "name": "Archdiocese of Hartford",
+    "url": "https://archdioceseofhartford.org/parishes/",
+    "adapter": "dpi_gis_directory",
+    "state": "CT",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified DPI GIS list: 204 parishes with coordinates and data-mass-times JSON rows."
+  },
+  {
+    "key": "savannah",
+    "name": "Diocese of Savannah",
+    "url": "https://diosav.org/en/parishes",
+    "adapter": "savannah_directory",
+    "state": "GA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified 77 FS4 directory cards with Sunday Mass schedules in data-search and coordinates on detail pages."
+  },
+  {
+    "key": "honolulu",
+    "name": "Diocese of Honolulu",
+    "url": "https://www.catholichawaii.org/umbraco/surface/liturgy/getLiturgies?liturgyTypeName=Mass",
+    "adapter": "honolulu_liturgy_api",
+    "state": "HI",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified first-party Umbraco JSON: 85 parishes with coordinates and weekly Mass times."
+  },
+  {
+    "key": "lexington",
+    "name": "Diocese of Lexington",
+    "url": "https://cdlex.org/parish-finder/",
+    "adapter": "lexington_w2gm",
+    "state": "KY",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified W2GM markers plus admin-ajax dialog fields for Mass, Confession and Adoration."
+  },
+  {
+    "key": "boise",
+    "name": "Diocese of Boise",
+    "url": "https://www.dioceseofboise.org/parishes",
+    "adapter": "boise_parish_websites",
+    "state": "ID",
+    "verified": true,
+    "default_limit": 40,
+    "notes": "Official diocesan directory lists 100 parishes with addresses and linked parish websites; schedules are read from those official parish pages."
+  },
+  {
+    "key": "chicago_polonia",
+    "name": "Archdiocese of Chicago (Polish Masses)",
+    "url": "https://polonia.archchicago.org/mass-schedules",
+    "adapter": "chicago_polonia_table",
+    "state": "IL",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified official table#pol with 37 timed parishes; dio.org is Cloudflare-blocked from this environment."
+  },
+  {
+    "key": "archstl",
+    "name": "Archdiocese of St. Louis",
+    "url": "https://www.archstl.org/join-us/mass-times/",
+    "adapter": "archstl_mass_times",
+    "state": "MO",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified embedded var results JSON on the official mass-times page: 157 Mass, 107 Confession and 119 Adoration result rows."
+  },
+  {
+    "key": "raleigh",
+    "name": "Diocese of Raleigh",
+    "url": "https://dioceseofraleigh.org/services?page=0",
+    "adapter": "raleigh_services",
+    "state": "NC",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified 12 paginated official service tables covering 98 parishes with Mass, Confession, Reconciliation and Adoration rows."
+  },
+  {
+    "key": "wvc",
+    "name": "Diocese of Wheeling-Charleston",
+    "url": "https://dwc.org/mass-times/",
+    "adapter": "wvc_mass_times",
+    "state": "WV",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified 129 accordion panels on the official mass-times page; 114 contain timed schedules."
+  },
+  {
+    "key": "manchester",
+    "name": "Diocese of Manchester",
+    "url": "https://directory.catholicnh.org/churchsearch",
+    "adapter": "manchester_directory",
+    "state": "NH",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified 118 official church list entries with service-listing detail pages; each detail gives Mass, Reconciliation and Adoration times."
+  },
+  {
+    "key": "charleston",
+    "name": "Diocese of Charleston",
+    "url": "https://directory.charlestondiocese.org/wp-sitemap-posts-parish-1.xml",
+    "adapter": "charleston_parish_sitemap",
+    "state": "SC",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified official parish sitemap with 117 detail pages; mass-times and confession-times blocks have timed rows. Coordinates come from the directory's FacetWP map JSON."
+  },
+  {
+    "key": "arlington",
+    "name": "Diocese of Arlington",
+    "url": "https://www.arlingtondiocese.org/parish-finder/",
+    "adapter": "arlington_gmw",
+    "state": "VA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified GeoMyWP form AJAX response with 77 parishes, coordinates and embedded Mass/Confession schedules."
+  },
+  {
+    "key": "seattle",
+    "name": "Archdiocese of Seattle",
+    "url": "https://archseattle.org/finder/",
+    "adapter": "seattle_aos_finder",
+    "state": "WA",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified official aosFinder REST endpoint listing 174 parishes; each parish page has a finderParishLiturgies block with Mass, Reconciliation and Adoration."
+  },
+  {
+    "key": "burlington",
+    "name": "Diocese of Burlington",
+    "url": "https://www.vermontcatholic.org/church-sitemap.xml",
+    "adapter": "burlington_sitemap",
+    "state": "VT",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified official church sitemap with 106 /church/{slug} pages; service-hours-list has masses, reconciliation and adoration rows."
+  },
+  {
+    "key": "sioux_falls",
+    "name": "Diocese of Sioux Falls",
+    "url": "https://sfcatholic.org/parishes/",
+    "adapter": "sioux_falls_pastorates",
+    "state": "SD",
+    "verified": true,
+    "default_limit": 25,
+    "notes": "Verified official diocesan parish directory links to pastorate sites whose Mass, Confession and Adoration pages carry named parish schedules."
+  }
+]
